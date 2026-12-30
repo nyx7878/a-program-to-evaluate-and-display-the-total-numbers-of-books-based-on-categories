@@ -12,7 +12,7 @@ int main()
     string types[5]= {"100", "200", "300",  "600", "700"};
     string description[5]= {"Adventure", "Science Fiction", "Literature", "Epics", "History"};
 
-    cout<< setfill('*') << setw(32) << "*" << endl;
+    cout<< endl << setfill('*') << setw(32) << "*" << endl;
     cout<< "What types of books do you want?" << endl;
     cout<< setw(32) << "*" << endl;
     cout<< "Code" << setfill(' ') << setw(28) << "Description" << endl;
